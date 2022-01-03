@@ -34,11 +34,9 @@ TSV.set ('\r', '')
 // run time usage
 const safeString = TSV.escape (`Don't
 you?`)
-
+```
 # Details
 
 ## Constructor 
 
 The class provided by `string-escape` is derived from [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) and shares its [constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/Map) argument format: if set, it must be an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) of key-value pairs.
-
-```
