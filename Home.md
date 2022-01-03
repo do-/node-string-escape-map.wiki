@@ -20,15 +20,7 @@ const TSV = new stringEscape ([
   [ "'", "''"],
 ])
 
-/* ...or, if you prefer
- new stringEscape (Object.entries ({
-  '\t': '\\t',
-  '\n': '\\n',
-  "'": "''",
-}))
-*/
-
-// possible adjustment
+// possible later adjustment
 TSV.set ('\r', '')
 
 // run time usage
