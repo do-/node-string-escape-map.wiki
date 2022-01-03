@@ -41,10 +41,17 @@ you?`)
 
 The class provided by `string-escape` is derived from [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) and shares its [constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/Map) argument format: if set, it must be an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) of key-value pairs.
 
-Additional restrictions on input are:
-* all keys and values must be (primitive) `string`s;
-* each key must be a single character string. 
+Additional restrictions on input are same as for the `set` method (see below).
 
-Under the hood, keys are stored as integer numbers.
+## Methods
 
-## The `escape` method
+### `set`
+
+The standard [set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/set) method is overloaded to effectively store char codes to safe substring mapping. So:
+
+* `key` and `value` must be (primitive) `string`s;
+* `key` must be a single character string. 
+
+Under the hood, the `key` parameter is subject to [charCodeAt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt).
+
+## `escape`
