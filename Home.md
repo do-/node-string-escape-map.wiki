@@ -14,19 +14,19 @@ npm install node-string-escape
 const stringEscape = require ('string-escape')
 
 // initialization
-const TSV = new stringEscape ([
+const MY_ESC = new stringEscape ([
   ['\t', '\\t'],
   ['\n', '\\n'],
   [ "'", "''"],
 ])
 
 // possible later adjustment
-TSV.set ('\r', '')
+MY_ESC.set ('\r', '')
 
 // run time usage
 const unsafeString = `Don't
 you?`
-const safeString = TSV.escape (unsafeString)
+const safeString = MY_ESC.escape (unsafeString)
 ```
 # Details
 
