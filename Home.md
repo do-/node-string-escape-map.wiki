@@ -74,7 +74,7 @@ No [replace](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/G
 
 No [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) is constructed.
 
-The given string is scanned with [charCodeAt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt) (which is significantly faster than [charAt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charAt)).
+The given string is scanned with [charCodeAt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt) (which is significantly faster and more memory efficient than [charAt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/charAt)).
 
 If no unsafe character is ever found, the argument is passed through untouched, without creating any temporary object at all.
 
