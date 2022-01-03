@@ -26,6 +26,7 @@ MY_ESC.set ('\r', '')
 // run time usage
 const unsafeString = `Don't
 you?`
+
 const safeString = MY_ESC.escape (unsafeString)
 ```
 # Details
@@ -62,3 +63,13 @@ const safeString = MY_ESC.escape (unsafeString)
 `null`, `undefined` etc. values cause [assertion errors](https://nodejs.org/dist/latest-v16.x/docs/api/assert.html#class-assertassertionerror). 
 
 Zero length strings are allowed.
+
+### Return value
+
+A primitive string with all occurrences of each character previously `set` replaced with corresponding substrings.
+
+# Implementation notes
+
+No [replace](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace) nor [replaceAll](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll) method is used.
+
+No [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) is constructed.
