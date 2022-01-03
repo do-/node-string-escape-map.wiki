@@ -5,7 +5,7 @@
 # Installation
 
 ```sh
-npm install node-string-escape-map
+npm install string-escape-map
 ```
 
 # Usage
