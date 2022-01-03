@@ -44,3 +44,7 @@ The class provided by `string-escape` is derived from [Map](https://developer.mo
 Additional restrictions on input are:
 * all keys and values must be (primitive) `string`s;
 * each key must be a single character string. 
+
+Under the hood, keys are stored as integer numbers.
+
+## The `escape` method
