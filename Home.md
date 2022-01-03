@@ -24,8 +24,9 @@ const TSV = new stringEscape ([
 TSV.set ('\r', '')
 
 // run time usage
-const safeString = TSV.escape (`Don't
-you?`)
+const unsafeString = `Don't
+you?`
+const safeString = TSV.escape (unsafeString)
 ```
 # Details
 
