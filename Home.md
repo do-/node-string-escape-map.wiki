@@ -1,3 +1,7 @@
+# Description
+
+`string-escape` is a class providing just one method: `escape` all "unsafe" characters in a given string, i. e., replace them with substrings from a predefined mapping.
+
 # Installation
 
 ```sh
